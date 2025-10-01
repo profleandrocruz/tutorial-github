@@ -56,6 +56,22 @@
       "steps": [
         "#git restore ."
       ]
+    },
+    {
+      "title": "Configure o GitHub Pages",
+      "steps": [
+        "=> Vá até o repositório no GitHub.",
+        "=> Clique em 'Settings' > 'Pages' (fica no menu lateral).",
+        "=> Em 'Source', selecione a branch main e a pasta /root (ou /docs, se seus arquivos estiverem lá).",
+        "=> Clique em 'Save'."
+      ]
+    },
+    {
+      "title": "Acesse seu site",
+      "steps": [
+        "Depois de alguns segundos, o GitHub vai gerar um link como:",
+        "=> https://seu-usuario.github.io/seu-site/"
+      ]
     }
   ]
 }
