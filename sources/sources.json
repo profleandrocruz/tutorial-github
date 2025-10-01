@@ -1,0 +1,61 @@
+{
+  "gitTutorial": [
+    {
+      "title": "Criar um novo repositório",
+      "steps": [
+        "#git init",
+        "#git add .",
+        "#git commit -m \"first commit\"",
+        "#git branch -M main (nome-da-branch)",
+        "#git remote add origin https://github.com/seu-usuario/seu-repositorio.git",
+        {
+          "alert": "CASO OCORRA ESSE ERRO (\"error: remote origin already exists.\")",
+          "solution": [
+            "#git remote remove origin",
+            "Execute novamente: #git remote add origin https://github.com/seu-usuario/seu-repositorio.git"
+          ]
+        },
+        "#git push -u origin main (nome-da-branch)"
+      ]
+    },
+    {
+      "title": "Enviar (push) as alterações de um projeto",
+      "steps": [
+        "#git add .",
+        "#git commit -m \"second commit\"",
+        "#git push -u origin main (nome-da-branch)"
+      ]
+    },
+    {
+      "title": "Enviar (push) um repositório existente",
+      "steps": [
+        "#git remote add origin https://github.com/seu-usuario/seu-repositorio.git",
+        "#git branch -M main",
+        "#git push -u origin main (nome-da-branch)"
+      ]
+    },
+    {
+      "title": "Clonar (clone) um repositório existente",
+      "steps": [
+        "#git clone https://github.com/seu-usuario/seu-repositorio.git",
+        "--> Edite o projeto",
+        "#git add .",
+        "#git commit -m \"Mensagem do commit\"",
+        "--> Para enviar suas alterações:",
+        "#git push -u origin nome-da-branch"
+      ]
+    },
+    {
+      "title": "Baixar alterações do repositório remoto",
+      "steps": [
+        "#git pull https://github.com/seu-usuario/seu-repositorio.git"
+      ]
+    },
+    {
+      "title": "Para restaurar um repositório local",
+      "steps": [
+        "#git restore ."
+      ]
+    }
+  ]
+}
